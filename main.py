@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "TypeScript builds a fortress of strict types, then hands you any, the trapdoor through which JavaScript sneaks in wearing a fake moustache."
+ENTRY = "TypeScript builds a fortress of strict types, then hands you any, the trapdoor through which JavaScript sneaks back in wearing a fake moustache."
 
 def main():
     os.makedirs("/output", exist_ok=True)
